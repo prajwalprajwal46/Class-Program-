@@ -1,18 +1,15 @@
 #include<stdio.h>
 void main()
 {
-int n,sq,sum=0,rem;
-printf("enter a number");
-scanf("%d",&n);
-sq=n*n;
-while(sq!=0)
+int bin,dec=0,base=1,rem;
+printf("enter binary number");
+scanf("%d",&bin);
+while(bin!=0)
 {
-rem=sq%10;
-sum=sum+rem;
-sq=sq/10;
+rem=bin%10;
+dec=dec+rem*base;
+base=base*2;
+bin=bin/10;
 }
-if(sum==n)
-printf("%d is neon number",n);
-else
-printf("%d is not neon number",n);
+printf("decimal = %d",dec);
 }
